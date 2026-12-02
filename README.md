@@ -6,8 +6,9 @@ Derived from NeonBunny. A Life program by tderk, originally LPro.py and Destiny 
 
 <img width="924" height="413" alt="Screenshot From 2026-08-08 22-33-37" src="https://github.com/user-attachments/assets/603c1e23-f58d-45aa-a633-f581a3c99c66" />
 
-Install/Update:
+Download: https://github.com/tderk-snowtiger/MProcs-st/releases/tag/MProcs
 
-      pip install -U MProcs
+Install/Upgrade:
 
+      pip install -U <.whl file>
 
